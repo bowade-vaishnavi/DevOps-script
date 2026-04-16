@@ -1,0 +1,37 @@
+
+<suite name="BlazeDemo Suite" parallel="false">
+
+    <test name="Smoke Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.blazedemo.tests.FlightBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Functional Tests">
+        <groups>
+            <run>
+                <include name="functional"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.blazedemo.tests.FlightBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Negative Tests">
+        <groups>
+            <run>
+                <include name="Negative"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.blazedemo.tests.FlightBookingTest"/>
+        </classes>
+    </test>
+
+</suite>
